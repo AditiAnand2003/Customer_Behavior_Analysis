@@ -1,4 +1,4 @@
-#🛍️ Customer Shopping Behavior Analysis
+#Customer Shopping Behavior Analysis🛍️
 
 An end-to-end data analytics project examining customer purchasing patterns, product preferences, demographic trends, and subscription behaviors across 3,900 retail transactions. Using Python, PostgreSQL, and Power BI, this project transforms raw transactional data into actionable business recommendations.
 
